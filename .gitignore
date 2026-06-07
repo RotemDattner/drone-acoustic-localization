@@ -1,0 +1,19 @@
+# MATLAB build artifacts
+slprj/
+*.slxc
+*.autosave
+AcousticTracker_ert_rtw/
+AcousticTracker_grt_rtw/
+codegen/
+*.mat
+
+# Python
+__pycache__/
+*.pyc
+
+# Generated PDFs (regenerate from source)
+*.pdf
+
+# OS
+.DS_Store
+Thumbs.db
